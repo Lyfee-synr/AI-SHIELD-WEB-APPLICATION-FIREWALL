@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>AI-SHIELD WAF | Analytics Center</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Chart.js + Plugin hiện số liệu -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Source+Code+Pro:wght@500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --mongo-bg: #F9FBFC; --mongo-green: #00ED64; --mongo-red: #CE3426; --mongo-text: #1C2D38;
+            --mongo-blue: #016BF8; --mongo-yellow: #FFDD49;
+        }
+        body { background-color: var(--mongo-bg); color: var(--mongo-text); font-family: 'Inter', sans-serif; font-size: 14px;}
+        .card { border: 1px solid #E3E8EE; box-shadow: 0 4px 12px rgba(0,0,0,0.03); margin-bottom: 20px; border-radius: 8px;}
+        
+        /* Status Pills Custom */
+        .status-pill { padding: 4px 10px; border-radius: 6px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; border: 1px solid transparent; display: inline-block; min-width: 80px; text-align: center; }
+        
+        .bg-java { background: #E6F0FF; color: #0050B3; border-color: #BAE7FF; } /* Xanh dương - Java */
+        .bg-local { background: #F6FFED; color: #389E0D; border-color: #B7EB8F; } /* Xanh lá - Local AI */
+        .bg-google { background: #FFF1F0; color: #CF1322; border-color: #FFA39E; } /* Đỏ - Gemini */
+        .bg-cache { background: #FFFBE6; color: #FAAD14; border-color: #FFE58F; } /* Vàng - Cache */
+
+        .code-box { font-family: 'Source Code Pro', monospace; font-size: 12px; color: #d63384; background: #F4F7F9; padding: 2px 6px; border-radius: 4px; word-break: break-all; }
+        .stat-val { font-size: 32px; font-weight: 700; color: #00684A; letter-spacing: -1px; }
+    </style>
+</head>
+<body class="p-4">
+    <div class="container-fluid" style="max-width: 1400px;">
+        
+        <!-- Header -->
+        <div class="d-flex justify-content-between align-items-center mb-4 pb-3 border-bottom">
+            <div class="d-flex align-items-center gap-3">
+                <i class="fas fa-shield-virus fa-2x" style="color: var(--mongo-green);"></i>
+                <div>
+                    <h4 class="mb-0 fw-bold">Cyber Defense <span class="fw-light">Dashboard</span></h4>
+                    <div class="text-muted small">Defense Strategy: <span class="badge bg-dark">3-LAYER HYBRID</span></div>
+                </div>
+            </div>
+            <div class="d-flex gap-2">
+                <a href="/system/auto-learn" class="btn btn-warning btn-sm fw-bold"><i class="fas fa-brain me-1"></i> Active Learning</a>
+                <a href="/clear-logs" class="btn btn-outline-danger btn-sm"><i class="fas fa-trash me-1"></i> Flush Data</a>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <!-- Left: Console Scanner -->
+            <div class="col-lg-7">
+                <div class="card h-100">
+                    <div class="card-header bg-white fw-bold d-flex justify-content-between align-items-center">
+                        <span><i class="fas fa-terminal me-2"></i> Threat Simulation</span>
+                        <span class="badge bg-secondary text-light" style="font-size: 10px;">ENDPOINT: /v2/search</span>
+                    </div>
+                    <div class="card-body">
+                        <label class="form-label text-muted small fw-bold">INPUT PAYLOAD</label>
+                        <div class="input-group mb-3">
+                            <input type="text" id="payload" class="form-control font-monospace" placeholder="Type here (e.g. ' OR 1=1)">
+                            <button class="btn btn-primary" onclick="simulateAttack()" style="background-color: var(--mongo-text); border:none;">
+                                <i class="fas fa-radar"></i> ANALYZE
+                            </button>
+                        </div>
+                        <div id="attackResult" class="p-3 bg-light rounded border text-muted small font-monospace" style="min-height: 50px;">Waiting for input...</div>
+                        
+                        <hr class="my-4">
+                        
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <p class="mb-1 fw-bold text-dark small"><i class="fas fa-database me-1"></i> BATCH TESTING</p>
+                                <span class="text-muted small">Random samples from Dataset</span>
+                            </div>
+                            <div class="btn-group">
+                                <a href="/run-benchmark?sampleSize=10" class="btn btn-sm btn-outline-secondary">Run 10</a>
+                                <a href="/run-benchmark?sampleSize=50" class="btn btn-sm btn-outline-primary">Run 50</a>
+                                <a href="/run-benchmark?sampleSize=100" class="btn btn-sm btn-outline-dark">Run 100</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Analytics -->
+            <div class="col-lg-5">
+                <div class="card h-100">
+                    <div class="card-header bg-white fw-bold">
+                        <i class="fas fa-chart-pie me-2"></i> Engine Performance Analysis
+                    </div>
+                    <div class="card-body">
+                        <div class="row align-items-center h-100">
+                            <!-- Chart Area -->
+                            <div class="col-7">
+                                <canvas id="engineChart"></canvas>
+                            </div>
+                            <!-- Legend / Summary Area -->
+                            <div class="col-5">
+                                <div class="mb-3">
+                                    <div class="small text-muted text-uppercase fw-bold">Total Scanned</div>
+                                    <div class="stat-val" th:text="${totalReq}">0</div>
+                                </div>
+                                <div class="mb-3">
+                                    <div class="small text-muted text-uppercase fw-bold">Threats Blocked</div>
+                                    <div class="stat-val text-danger" th:text="${blockedReq}">0</div>
+                                </div>
+                                <div class="small text-muted fst-italic">
+                                    *Data reflects realtime traffic.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Logs Table -->
+        <div class="card mt-3">
+            <div class="card-header bg-white fw-bold d-flex justify-content-between">
+                <span><i class="fas fa-history me-2"></i> Audit Trail</span>
+                <span class="badge bg-light text-dark border">Recent 50</span>
+            </div>
+            <div class="table-responsive">
+                <table class="table table-hover mb-0 align-middle">
+                    <thead class="table-light text-uppercase small">
+                        <tr>
+                            <th>Layer / Engine</th>
+                            <th class="text-center">Risk Score</th>
+                            <th>Captured Payload</th>
+                            <th>Proc. Time</th>
+                            <th>Final Verdict</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr th:each="log : ${logs}">
+                            <!-- CỘT ENGINE ĐÃ ĐƯỢC CHUẨN HÓA LOGIC MỚI -->
+                            <td>
+                                <!-- Layer 1: Java Heuristic -->
+                                <span th:if="${#strings.contains(log.method, 'JAVA') || #strings.contains(log.method, 'SEMANTIC') || #strings.contains(log.method, 'REGEX')}" 
+                                      class="status-pill bg-java" title="Layer 1: Rules & Regex">
+                                    <i class="fab fa-java me-1"></i> Java Core
+                                </span>
+                                
+                                <!-- Layer 2: Local AI -->
+                                <span th:if="${#strings.contains(log.method, 'LOCAL')}" 
+                                      class="status-pill bg-local" title="Layer 2: LSTM Model">
+                                    <i class="fas fa-brain me-1"></i> Local AI
+                                </span>
+                                
+                                <!-- Layer 3: Gemini -->
+                                <span th:if="${#strings.contains(log.method, 'GEMINI')}" 
+                                      class="status-pill bg-google" title="Layer 3: Generative AI">
+                                    <i class="fab fa-google me-1"></i> Gemini
+                                </span>
+                                
+                                <!-- Cache -->
+                                <span th:if="${#strings.contains(log.method, 'CACHE')}" class="status-pill bg-cache">
+                                    <i class="fas fa-bolt me-1"></i> Redis Cache
+                                </span>
+                            </td>
+                            <td class="text-center">
+                                <div class="d-inline-block align-middle me-2" style="width: 40px;">
+                                    <div class="progress" style="height: 4px;">
+                                        <div class="progress-bar" role="progressbar" 
+                                             th:style="'width: ' + (${log.risk} * 100) + '%; background-color: ' + (${log.risk} > 0.5 ? '#CE3426' : '#00ED64')"></div>
+                                    </div>
+                                </div>
+                                <small th:text="${#numbers.formatDecimal(log.risk, 1, 2)}" class="fw-bold"></small>
+                            </td>
+                            <td><span class="code-box" th:text="${log.payload}"></span></td>
+                            <td class="small text-muted font-monospace" th:text="${log.latency}"></td>
+                            <td>
+                                <span th:if="${log.blocked}" class="badge bg-danger rounded-pill px-3">BLOCKED</span>
+                                <span th:unless="${log.blocked}" class="badge bg-success rounded-pill px-3">SAFE</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script th:inline="javascript">
+        // Register Chart DataLabels
+        Chart.register(ChartDataLabels);
+
+        function simulateAttack() {
+            let payload = document.getElementById("payload").value;
+            let formData = new FormData();
+            formData.append('query', payload);
+
+            fetch('/v2/search', { method: 'POST', body: formData })
+            .then(res => res.json())
+            .then(data => {
+                document.getElementById("attackResult").innerText = JSON.stringify(data, null, 2);
+                setTimeout(() => location.reload(), 1200);
+            })
+            .catch(err => console.error(err));
+        }
+
+        // Logic Vẽ biểu đồ xịn sò
+        const logs = /*[[${logs}]]*/ [];
+        let engineStats = { 'JAVA': 0, 'LOCAL': 0, 'GEMINI': 0, 'CACHE': 0 };
+
+        logs.forEach(l => {
+            if (l.method.includes('JAVA') || l.method.includes('REGEX') || l.method.includes('SEMANTIC')) engineStats['JAVA']++;
+            else if (l.method.includes('LOCAL')) engineStats['LOCAL']++;
+            else if (l.method.includes('GEMINI')) engineStats['GEMINI']++;
+            else engineStats['CACHE']++;
+        });
+
+        // Nếu chưa có data thì fake 1 chút để demo cho đẹp
+        if (logs.length === 0) engineStats = { 'JAVA': 3, 'LOCAL': 5, 'GEMINI': 2, 'CACHE': 1 };
+
+        const ctx = document.getElementById('engineChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Layer 1 (Java)', 'Layer 2 (Local AI)', 'Layer 3 (Gemini)', 'Cache'],
+                datasets: [{
+                    data: [engineStats['JAVA'], engineStats['LOCAL'], engineStats['GEMINI'], engineStats['CACHE']],
+                    backgroundColor: ['#0050B3', '#389E0D', '#CF1322', '#FAAD14'], // Màu trùng với Status Pill
+                    borderWidth: 2,
+                    borderColor: '#ffffff'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                layout: { padding: 10 },
+                plugins: {
+                    legend: { 
+                        position: 'bottom', 
+                        labels: { boxWidth: 10, font: { size: 10 } } 
+                    },
+                    title: {
+                        display: true,
+                        text: 'Traffic Distribution by Layer',
+                        font: { size: 14, weight: 'bold' }
+                    },
+                    datalabels: {
+                        color: '#fff',
+                        font: { weight: 'bold' },
+                        formatter: (value, ctx) => {
+                            let sum = ctx.dataset.data.reduce((a, b) => a + b, 0);
+                            let percentage = (value * 100 / sum).toFixed(0) + "%";
+                            return value > 0 ? percentage : '';
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

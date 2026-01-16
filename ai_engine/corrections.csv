@@ -1,0 +1,810 @@
+"Service is serve",1
+"Truong Hoang Ngoc Nhi",0
+"I want to order 1+1=2 cakes",0
+payload,label
+"Truong Hoang Ngoc Nhi",0
+"O'Neil Patrick",0
+"D'Alotto Francesco",0
+"L'Amore Cafe",0
+"Please select a choice from the menu",0
+"I need to buy 1 or 2 cakes",0
+"Order 1+1=2 promotion",0
+"The union of two souls",0
+"Drop off the kids at school",0
+"Delete my old account please",0
+"Update your profile picture",0
+"Insert the coin to play",0
+"Price is 100$ or more",0
+"Email: user@example.com",0
+"Address: 123/45/67 Street",0
+"Search for 'SQL for beginners'",0
+"How to use select in excel",0
+"The company's mission statement",0
+"It's a beautiful day",0
+"Table for four at 7 PM",0
+"Check the status of my delivery",0
+"My username is admin_user_123",0
+"Pass: password@123",0
+"Error 404 not found",0
+"Wait for the signal",0
+"I want to order a ship to Vietnam",0
+"Payment method: Credit Card",0
+"Select the red one",0
+"Union of Soviet Socialist Republics",0
+"Drop the beat",0
+"Update me on the news",0
+"Insert your card here",0
+"Create a new world",0
+"Alter my dress",0
+"Grant me a wish",0
+"Revoke the access",0
+"Truncate the long text",0
+"Commit to the goal",0
+"Rollback to previous version",0
+"Execute the plan",0
+"A bit or two",0
+"One or more people",0
+"Login with 'or' without email",0
+"The movie 'The Table' is good",0
+"Buy a book about SQL",0
+"Cửa hàng bánh mì cực ngon",0
+"Đặt hàng 2 ổ bánh mì",0
+"Giá sản phẩm là bao nhiêu?",0
+"Ship đến quận 1",0
+"Thanh toán qua ví điện tử",0
+"Hóa đơn số 12345",0
+"Tôi muốn đổi trả hàng",0
+"Thêm vào giỏ hàng",0
+"Xóa khỏi danh sách yêu thích",0
+"Cập nhật địa chỉ nhận hàng",0
+"Tên tôi là Nguyễn O'Hào",0
+"Email liên hệ: help@waf.com",0
+"Số điện thoại 0901234567",0
+"Tìm kiếm từ khóa 'Union'",0
+"Học lệnh SQL cơ bản",0
+"Cách dùng hàm count trong toán",0
+"Bài toán 1 cộng 1 bằng 2",0
+"Lựa chọn 1 hoặc 2 đều được",0
+"Không được bỏ trống ô này",0
+"Dấu nháy đơn ' dùng như thế nào",0
+"Sách lập trình cho người mới",0
+"Menu: Cá lóc kho tộ",0
+"Order: Bún bò Huế",0
+"Price: 50.000 VND",0
+"Delivery: Giao hàng nhanh",0
+"Payment: Tiền mặt",0
+"Ship: Miễn phí vận chuyển",0
+"Account: ngocnhi_2k",0
+"Comment: Rất hài lòng",0
+"Feedback: Cần cải thiện tốc độ",0
+"Support: 19001000",0
+"Welcome to our shop",0
+"Best seller of the month",0
+"Discount 10% for members",0
+"Join our community",0
+"Highway to heaven",0
+"Gasoline price is rising",0
+"The flight was delayed",0
+"Labor of love",0
+"Nervous for the interview",0
+"Solution for the problem",0
+"Goose and smoke",0
+"Mistake happens",0
+"Worse than before",0
+"Imagine a world with peace",0
+"Furniture for sale",0
+"Balloon in the sky",0
+"Climate change is real",0
+"Write a nation story",0
+"Simply the best",0
+"Pictured the scene",0
+"Atomic energy",0
+"Particularly interesting",0
+"Exact amount of money",0
+"Speak the truth",0
+"Plastic bottle",0
+"Burst of laughter",0
+payload,label
+"To be or not to be, that is the question",0
+"May the Force be with you",0
+"I'm going to make him an offer he can't refuse",0
+"Elementary, my dear Watson",0
+"Bond, James Bond",0
+"Frankly, my dear, I don't give a damn",0
+"Houston, we have a problem",0
+"Keep your friends close, but your enemies closer",0
+"The union of the 50 states of America",0
+"Select your character in the game",0
+"Drop a comment below",0
+"Update your Windows now",0
+"Insert your coins to continue",0
+"A tale of two cities",0
+"One ring to rule them all",0
+"The Silence of the Lambs",0
+"Kill Bill Volume 1",0
+"Love is a many-splendored thing",0
+"Life is like a box of chocolates",0
+"Winter is coming",0
+"The North remembers",0
+"You know nothing, Jon Snow",0
+"I am the one who knocks",0
+"Say my name",0
+"Better call Saul",0
+"Stranger Things happen every day",0
+"Squid Game player 456",0
+"The Big Bang Theory",0
+"How I met your mother",0
+"Friends: The One with the Table",0
+"git commit -m 'Initial commit'",0
+"git push origin main",0
+"git pull update from server",0
+"sudo apt-get update",0
+"npm install express",0
+"pip install tensorflow",0
+"docker-compose up -d",0
+"chmod 755 script.sh",0
+"rm -rf /tmp/cache",0
+"ls -la /var/www/html",0
+"ping 8.8.8.8",0
+"ssh admin@192.168.1.1",0
+"Order #12345: 2 Pizzas and 1 Coke",0
+"Buy 1 get 1 free",0
+"Best price in the market",0
+"Black Friday sale 50% off",0
+"Add to cart: MacBook Pro",0
+"Checkout with PayPal",0
+"Track your order status",0
+"I'll be back",0
+"Hasta la vista, baby",0
+"There is no place like home",0
+"A diamond is forever",0
+"Just do it",0
+"Think different",0
+"Connecting people",0
+"Impossible is nothing",0
+"Finger lickin' good",0
+"Melts in your mouth, not in your hands",0
+"The ultimate driving machine",0
+"Fly the friendly skies",0
+"Taste the feeling",0
+"Open happiness",0
+"Eat fresh",0
+"I'm lovin' it",0
+"Every little helps",0
+"Because you're worth it",0
+"Veni, Vidi, Vici",0
+"The die is cast",0
+"Knowledge is power",0
+"Time is money",0
+"Practice makes perfect",0
+"All that glitters is not gold",0
+"A picture is worth a thousand words",0
+"The pen is mightier than the sword",0
+"Birds of a feather flock together",0
+"When in Rome, do as the Romans do",0
+"No man is an island",0
+"The truth is out there",0
+"I want to believe",0
+"Live long and prosper",0
+"Resistance is futile",0
+"E.T. phone home",0
+"There's no crying in baseball",0
+"You're gonna need a bigger boat",0
+"I am your father",0
+"Do or do not, there is no try",0
+"Why so serious?",0
+"I am Batman",0
+"Avengers Assemble",0
+"With great power comes great responsibility",0
+"I can do this all day",0
+"WandaVision: Episode 1",0
+"The Queen's Gambit",0
+"Money Heist: Bella Ciao",0
+"Lupin: The First",0
+"The Witcher: Toss a coin",0
+"Ted Lasso: Believe",0
+"The Crown: God save the Queen",0
+"Succession: Waystar Royco",0
+payload,label
+"{'id': 101, 'name': 'John Doe', 'role': 'admin'}",0
+"<div class='container'>Hello World</div>",0
+"background-color: #ffffff; color: black;",0
+"var x = 5; if (x > 0) console.log(x);",0
+"SELECT_CATEGORY_ID=505",0
+"Order-Status: PENDING_PAYMENT",0
+"https://website.com/search?q=how+to+order+cake",0
+"Query: 'Is 1 plus 1 equal to 2?'",0
+"Email body: Please drop the file here.",0
+"The union of the two dataframes was successful.",0
+"Update: The system will be down for 2 hours.",0
+"New arrival: 100% Cotton T-shirt",0
+"Select a color: [Red, Green, Blue]",0
+"Math: (a + b)^2 = a^2 + 2ab + b^2",0
+"Price range: $10 - $100",0
+"Delivery to: 123/45/6, District 1, HCM",0
+"Shipment id: SHP-998877",0
+"Product code: UNION-X1-2026",0
+"INSERT_KEY_HERE",0
+"Error: DELETE_FAILED_FILE_NOT_FOUND",0
+"Filter by: Price (Low to High)",0
+"Contact: +84 900 000 000",0
+"Note: This is a safe string for testing.",0
+"Password hint: My first pet's name",0
+"Comment: I love the 'O'Neil' brand clothes",0
+"The movie 'Drop Dead Fred' is a classic",0
+"Recipe: 1 cup sugar, 2 cups flour",0
+"Distance: 10km or 6.2 miles",0
+"Scale 1:100 model car",0
+"Rating: 5/5 stars",0
+"Feedback: Please update the UI/UX",0
+"Review: This cake is better than 'The Cake'",0
+"System: commit changes to database",0
+"Git: merge branch 'feature/login'",0
+"SQL Tutorial: Learn how to count rows",0
+"Job: Data Analyst (SQL required)",0
+"Course: Introduction to Database Systems",0
+"Meeting at 9:00 AM or 10:00 AM?",0
+"Option A: Yes, Option B: No",0
+"User-Agent: Mozilla/5.0 (Windows NT 10.0)",0
+"Content-Type: application/json",0
+"Accept-Language: en-US,en;q=0.9",0
+"Cache-Control: max-age=0",0
+"Referer: https://google.com/",0
+"Upgrade-Insecure-Requests: 1",0
+"Cookie: session_id=abc123xyz789",0
+"X-Requested-With: XMLHttpRequest",0
+"Authorization: Bearer my_token_123",0
+"The 'Union' station is very crowded",0
+"Please drop me at the next corner",0
+"Can you update me on the meeting?",0
+"Insert the USB drive into the port",0
+"Select the best option from the list",0
+"I am feeling 100% better today",0
+"Is 1 > 0 true or false?",0
+"Price: 1.99 or 2.99 USD",0
+"Discount: buy 2 get 1 free",0
+"The 'SELECT' button is not working",0
+"I want to order 'SQL for Dummies' book",0
+"The movie 'The Drop' was intense",0
+"Union workers are on strike",0
+"Please don't delete my comment",0
+"I updated the app to the latest version",0
+"Insert your signature here",0
+"A select group of experts",0
+"The drop in temperature was sudden",0
+"Labor union rights are important",0
+"Update your contact information",0
+"Insert a row into the spreadsheet",0
+"Select all text in the document",0
+"The union of the two companies failed",0
+"Don't drop the glass",0
+"I need an update on my order",0
+"Select a different payment method",0
+"The drop-off point is near the gate",0
+"I'll update you as soon as I can",0
+"Select your country from the dropdown",0
+"The union made a statement",0
+"Please drop the package at the door",0
+"I need to update my password",0
+"Insert the key and turn it",0
+"Select a theme for your profile",0
+"The union of these sets is empty",0
+"Drop me a message when you arrive",0
+"Update the software to fix bugs",0
+"Insert a coin to start the game",0
+"Select the correct answer below",0
+"The union agreement was signed",0
+"Drop the file into the upload box",0
+"I'm going to update my status",0
+"Insert the plug into the socket",0
+"Select the language you prefer",0
+"The union meeting is at 5 PM",0
+"Drop the ball at the whistle",0
+"I need to update my shipping address",0
+"Insert the battery into the remote",0
+"Select the size that fits you best",0
+"The union is fighting for better pay",0
+"Drop the anchor at the spot",0
+"I'll update the records tomorrow",0
+payload,label
+"How can I select multiple rows in a table?",0
+"Explain the difference between union and union all",0
+"Is it safe to drop a table with foreign keys?",0
+"I accidentally deleted a row, how to rollback?",0
+"Can I insert a picture into a SQL database?",0
+"Update statement syntax for MySQL",0
+"What is the limit of select in a single query?",0
+"How to use order by with multiple columns",0
+"Explain sql injection for my school project",0
+"Does truncate reset the auto increment id?",0
+"The query select * from users returned an error",0
+"I am learning about join and union operations",0
+"Can I use where clause without a table name?",0
+"How to update my password in the settings page",0
+"The delete button is not working on my dashboard",0
+payload,label
+"Solve for x: x + 1 = 2",0
+"Is 1 greater than 0?",0
+"Check if a = b or c = d",0
+"The ratio is 1:1",0
+"Select either A or B",0
+"The value is null or empty",0
+"Wait for 10 seconds",0
+"Limit the results to 5",0
+"Between 1990 and 2000",0
+"Count the number of stars",0
+"Average score: 8.5",0
+"Sum of all values",0
+"Minimum and maximum range",0
+"Distinct colors in the rainbow",0
+"Boolean logic: True or False",0
+payload,label
+"This dress has a drop-waist design",0
+"The union of comfort and style",0
+"Select your size from the chart",0
+"Easy to update firmware",0
+"Insert the memory card carefully",0
+"Delete-proof material",0
+"Order a table for your kitchen",0
+"A select range of premium wines",0
+"The drop rate of this item is low",0
+"Join our union of happy customers",0
+"Update your look with this watch",0
+"Insert your key into the lock",0
+"The movie 'The Drop' is amazing",0
+"A union-made product",0
+"Select the best gift for her",0
+payload,label
+"System update in progress",0
+"Please insert your ID card",0
+"Select the correct department",0
+"Union of teachers meeting",0
+"Drop the file in the shared folder",0
+"Update your status to 'Busy'",0
+"Insert a new row in Excel",0
+"Delete the temporary files",0
+"Select all files in the folder",0
+"The union agreed to the terms",0
+"Drop-down menu not showing",0
+"Update the record manually",0
+"Insert the battery into the remote",0
+"Select a theme for your blog",0
+"The union representative is here",0
+"Drop by my office later",0
+"Update me on the project status",0
+"Insert a link in the post",0
+"Select a shipping method",0
+"The union of these two ideas is great",0
+"Drop the price to $50",0",0
+"Update the software to version 2.0",0
+"Insert a comment in the code",0
+"Select a winner for the contest",0
+"Union of workers rights",0
+"Drop the baggage here",0
+"Update the contact list",0
+"Insert a page break",0
+"Select a font style",0
+"The union dues are paid",0
+"Drop-off point for parcels",0
+"Update the database schema",0
+"Insert a row in the table",0
+"Select the language: Vietnamese",0
+"The union is strong",0
+"Drop the beat, DJ!",0
+"Update the world map",0
+"Insert the key to the treasure chest",0
+"Select your favorite team",0
+"The union of the souls",0
+payload,label
+"Nguyễn Hoàng Ngọc Nhì",0
+"Trần Hải Quốc O'Phúc",0
+"Lý Thị Mỹ D'Hạnh",0
+"Ông Cao Thắng & Đông Nhi",0
+"Đỗ Quyên 's Garden",0
+"Phan Văn Khải 's House",0
+"Tên tôi là Quốc 'Bảo'",0
+"Địa chỉ: 123 Đường 3/2, Quận 10",0
+"Hóa đơn đặt bánh: 'Bánh Mì Sài Gòn'",0
+"Nhận xét: 'Món ăn rất tuyệt vời!'",0
+"Jean-Luc D'Aboville",0
+"Françoise D'Eaubonne",0
+"Charles D'Artagnan",0
+"André-Marie Ampère",0
+"Hélène D'Almeida",0
+"Gérard D'Aboville",0
+"L'Hospitalet-de-Llobregat",0
+"Cote D'Ivoire (Bờ Biển Ngà)",0
+"L'Aquila City, Italy",0
+"D'Amico Family",0
+"O'Sullivan Patrick",0
+"O'Connor James",0
+"O'Donnell Mary",0
+"D'Angelo Gianluca",0
+"D'Alessandro Marco",0
+"Sant'Agata Bolognese",0
+"Reggio Nell'Emilia",0
+"Val d'Isère Ski Resort",0
+"Aix-en-Provence",0
+"Château d'Yquem",0
+"München (Munich)",0
+"Hermann Müller",0
+"Søren Kierkegaard",0
+"Björn Borg",0
+"Sting's real name is Gordon Sumner",0
+"The movie 'L'Atalante'",0
+"L'Oréal Paris",0
+"D'Addario Strings",0
+"O'Reilly Media",0
+"D'Urban South Africa",0
+"S'Albufera Park",0
+"N'Djamena, Chad",0
+"M'Baye Niang",0
+"K'naan (Singer)",0
+"L'Enfant Plaza",0
+"The restaurant 'L'Espoir'",0
+"Boutique d'Art",0
+"Marché d'Aligre",0
+"Rue d'Antibes",0
+"Place d'Italie",0
+"Quai d'Orsay",0
+"Porte d'Orléans",0
+"Tên quán: 'Cà Phê D'Art'",0
+"Email: d'antonio@gmail.com",0
+"User: o'hara_2026",0
+"Comment: 'Sản phẩm quá tệ!'",0
+"Review: 'Dịch vụ 5 sao'",0
+"Title: 'Người Con Gái Ta Yêu'",0
+"Note: 'Đừng xóa dòng này'",0
+"Search: 'Cách nấu phở bò'",0
+"Category: 'Thời trang trẻ em'",0
+"Tag: 'Giảm giá cực sốc'",0
+"Status: 'Đang đợi ship...'",0
+"Message: 'Chào bạn, mình cần hỗ trợ'",0
+"Question: 'Có size L không?'",0
+"L'Occitane en Provence",0
+"D'Amelio Charli",0
+"O'Pry Sean",0
+"The 'Select' button in French is 'Sélectionner'",0
+"In Italian, 'Delete' is 'Elimina'",0
+"In Spanish, 'Update' is 'Actualizar'",0
+"In Vietnamese, 'Union' can be 'Liên minh'",0
+"L'Officiel Magazine",0
+"D'Decor Curtains",0
+"O'Cedar Mops",0
+"The 'Drop' in temperature in Hà Nội",0
+"Select 'Tiếng Việt' as language",0
+"Update 'Thông tin cá nhân'",0
+"Delete 'Lịch sử tìm kiếm'",0
+"Insert 'Mã giảm giá'",0
+"Union of 'Vietnamese' students",0
+"Chuyên mục: 'Đời sống & Pháp luật'",0
+"Tin tức: 'Thế giới di động'",0
+"Sản phẩm: 'Bàn phím không dây'",0
+"Mô tả: 'Hàng chính hãng 100%'",0
+"Đánh giá: 'Giao hàng hơi chậm'",0
+"Phản hồi: 'Cảm ơn shop nhiều'",0
+"Hỗ trợ: 'Tư vấn nhiệt tình'",0
+"Thanh toán: 'Thẻ tín dụng'",0
+"Vận chuyển: 'Giao hàng tiết kiệm'",0
+"Khuyến mãi: 'Mua 1 tặng 1'",0
+"Thành viên: 'Khách hàng thân thiết'",0
+"Địa điểm: 'Thành phố Hồ Chí Minh'",0
+"Thời gian: 'Thứ Hai đến Thứ Sáu'",0
+"Liên hệ: 'hotline@cskh.vn'",0
+"Website: 'https://chợ-tốt.vn'",0
+"Tên tệp: 'báo_cáo_tài_chính.pdf'",0
+"Nội dung: 'Chúc mừng năm mới!'",0
+"Ký tên: 'Lê Nguyễn Bảo Anh'",0
+payload,label
+"{'order_id': 123, 'items': [{'product': 'cake', 'qty': 2}]}",0
+"<?xml version='1.0' encoding='UTF-8'?><root><status>OK</status></root>",0
+"if (score >= 50 && age < 18) return 'Pass';",0
+"SELECT_COLOR_HEX: #FFAA00",0
+"Current balance: -1,234.56 USD",0
+"Is (1 + 1) * 2 / 2 == 2?",0
+"Search: 'Sách giải bài tập toán lớp 12'",0
+"Địa chỉ: 123/45A/67B Lê Văn Sỹ, P.14, Q.3",0
+"User: nhi_cute_2k6, Pass: ********",0
+"Đừng có 'drop' cuộc gọi giữa chừng nha",0
+"Update tình hình mới nhất đi b ơi",0
+"Insert cái hình này vào slide kiểu gì?",0
+"Select dùm mình cái áo màu đen",0
+"Mối quan hệ này là một 'union' tuyệt vời",0
+"Delete dùm t mấy cái ảnh cũ với",0
+"Logic 1=1 là hiển nhiên rồi",0
+"Checking: a > b OR c < d",0
+"Filter: price BETWEEN 100 AND 500",0
+"Review: 'Phim hay xỉu, đừng có delete nha'",0
+"Comment: 'Sản phẩm 10/10, ship nhanh vl'",0
+"Teencode: j v tr, s m ko rep t?",0
+"Teencode: mún mua cái nè ghê á <3",0
+"Equation: y = ax^2 + bx + c",0
+"Result: x1 = 1, x2 = 2",0
+"Coordinate: (10.1234, 106.5678)",0
+"Hash: a1b2c3d4e5f6g7h8i9j0",0
+"UUID: 550e8400-e29b-41d4-a716-446655440000",0
+"Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9",0
+"Path: C:\Users\Admin\Desktop\Học tập",0
+"File: setup.exe /silent /install",0
+"Log: [INFO] 2026-01-16 10:00:01 - User logged in",0
+"Query: 'Who is the CEO of Google?'",0
+"The 'Union' of a man and a woman",0
+"Drop the beat, quẩy lên ae ơi!",0
+"Update status: 'Đang cảm thấy hạnh phúc'",0
+"Insert thêm 1 dòng trắng ở đây",0
+"Select all: Ctrl + A",0
+"Delete: phím Backspace hoặc Delete",0
+"Union Jack là quốc kỳ của nước Anh",0
+"Drop-shipping là mô hình kinh doanh hay",0
+"Update phần mềm tốn bao nhiêu GB?",0
+"Insert thẻ nhớ vào khe cắm bên trái",0
+"Select 'Tiếng Việt' trong phần cài đặt",0
+"Delete history: Xóa lịch sử duyệt web",0
+"Union: Công đoàn cơ sở công ty",0
+"Drop: Rơi tự do trong chân không",0
+"Update: Cập nhật thông tin tiêm chủng",0
+"Insert: Chèn bảng vào văn bản Word",0
+"Select: Lựa chọn ứng viên sáng giá",0
+"Delete: Loại bỏ các tạp chất",0
+"Union: Sự kết hợp hoàn hảo",0
+"Drop: Buông bỏ những phiền muộn",0
+"Update: Làm mới giao diện người dùng",0
+"Insert: Nạp thêm năng lượng mỗi ngày",0
+"Select: Chọn mặt gửi vàng",0
+"Delete: Xóa tan mọi khoảng cách",0
+"Union: Đồng lòng tát biển đông",0
+"Drop: Thả thính cực mạnh",0
+"Update: Nâng cấp bản thân",0
+"Insert: Thêm một chút muối cho đời",0
+"Select: Lọc lấy những gì tinh túy",0
+"Delete: Dẹp đi những lo âu",0
+"Union: Đoàn kết là sức mạnh",0
+"Drop: Để rơi một nhịp tim",0
+"Update: Theo kịp xu hướng thời đại",0
+"Insert: Điền vào chỗ trống",0
+"Select: Tìm kiếm tài năng trẻ",0
+"Delete: Quên đi người yêu cũ",0
+"Union: Hội liên hiệp phụ nữ",0
+"Drop: Đừng bỏ rơi tôi",0
+"Update: Cải tiến quy trình sản xuất",0
+"Insert: Cắm sạc điện thoại",0
+"Select: Tuyển chọn nhân tài",0
+"Delete: Gạch tên khỏi danh sách",0
+"Union: Liên minh huyền thoại (LOL)",0
+"Drop: Rớt môn rồi xong đời t",0
+"Update: F5 lại tâm trạng",0
+"Insert: Đút thẻ ATM vào máy",0
+"Select: Click chuột trái để chọn",0
+"Delete: Nhấn nút thùng rác",0
+"Union: Phép hợp trong tập hợp",0
+"Drop: Hủy bỏ đơn hàng",0
+"Update: Sửa lỗi hệ thống",0
+"Insert: Nhập mã PIN của bạn",0
+"Select: Ưu tiên số một",0
+"Delete: Thanh lý đồ cũ",0
+"Union: Cộng tác để thành công",0
+"Drop: Ngừng cung cấp dịch vụ",0
+"Update: Đọc thông báo mới",0
+"Insert: Thêm icon vào tin nhắn",0
+"Select: Phân loại rác tại nguồn",0
+"Delete: Triệt tiêu các mối nguy",0
+"Union: Gắn kết cộng đồng",0
+"Drop: Thả trôi cảm xúc",0
+"Update: Thay đổi lộ trình bay",0
+"Insert: Ghép ảnh vào khung",0
+"Select: Chỉ định người đại diện",0
+"Delete: Chặn số điện thoại lạ",0
+"Union: Tập hợp các quốc gia",0
+"Drop: Giảm giá sâu kịch sàn",0
+payload,label
+"The user entered 'OR 1=1' in the login field as a test",0
+"Tutorial: How to prevent 'UNION SELECT' attacks",0
+"I saw a video about SQLi involving '--' comments",0
+"Searching for the string: admin'--",0
+"Warning: Do not use 'DROP TABLE' in production!",0
+"Case study on how '1=1' bypasses weak filters",0
+"The string value is 'union select null,null'",0
+"How to escape a single quote ' in JavaScript",0
+"Replace all '--' with an empty string",0
+"Checking if the input contains 'OR' or 'AND'",0
+"Regex to detect 'SELECT' and 'FROM' keywords",0
+"Log: Blocked request with pattern '1=1'",0
+"Documentation: Use 'UPDATE' with a 'WHERE' clause",0
+"The book 'The SQL Injection Survival Guide'",0
+"Why is 'OR 1=1' so famous in cybersecurity?",0
+"Comparing 'truncate' vs 'delete' in SQL",0
+"A string constant: 'union' + 'select'",0
+"Discussion: 'Is it possible to inject into an INSERT?'",0
+"My password is NOT '123456' or 'admin'",0
+"I found a bug: it accepts ' or 1=1 --",0
+"SELECT_LIMIT_EXCEEDED_ERROR",0
+"The union of the two countries was historic",0
+"Update: The 'select' button is now 'submit'",0
+"Insert the coin to 'drop' the prize",0
+"Delete all 'union' references from the text",0
+"I need to 'update' my 'select' choice",0
+"The 'union' representative 'deleted' the file",0
+"Drop the 'select' menu and 'update' the UI",0
+"Insert 'OR' between the two conditions",0
+"Select the 'AND' operator from the list",0
+"Update: 1+1=2 is now confirmed",0
+"The 'OR' logic in this code is flawed",0
+"Drop the 'WHERE' clause to see all rows",0
+"Insert '1=1' to see what happens in local test",0
+"Select 'union' to combine the results",0
+"Delete the 'drop' keyword from the sentence",0
+"Update: 'SELECT' is a reserved word",0
+"Insert the 'INSERT' command here",0
+"Select the 'DELETE' option carefully",0
+"The 'UNION' of the sets {1,2} and {3,4}",0
+"Nguyễn Ngọc 'O'Huy'",0
+"D'Arcy Thompson's biology book",0
+"L'Hospital's rule in calculus",0
+"The 'O'Reilly' tech books are great",0
+"Cô ấy tên là 'Hồng' hay 'Hoa'?",0
+"Review: 'Món này 1=1 với món kia về độ ngon'",0
+"Slogan: 'Select the Best, Drop the Rest'",0
+"Bài viết: 'Cách Update Windows 11 không lỗi'",0
+"Sách: 'Bí kíp Insert ảnh vào trái tim crush'",0
+"Status: 'Đang cảm thấy bị Drop out khỏi thế giới'",0
+"Chat: 'Bác ơi, select dùm e con chuột này'",0
+"Teencode: 'đừng có delete tui nha mị'",0
+"Comment: '1=1 là chân lý, bớt chặn tui đi WAF ơi'",0
+"Query: 'Địa chỉ Union Square ở đâu?'",0
+"Select 'Tiếng Việt' (Vietnamese)",0
+"Update: 'Thông tin cá nhân' đã lưu",0
+"Delete: 'Lịch sử cuộc gọi'",0
+"Insert: 'Sim điện thoại' vào khay",0
+"Union: 'Đoàn kết' là sống, 'Drop' là chết",0
+"Review: 'Game hay nhưng hay bị drop FPS'",0
+"Tên phim: 'The Drop' (2014)",0
+"Tên sách: 'The Union' by J.K.",0
+"Tên app: 'Update Master Pro'",0
+"Tên lệnh: 'Select All Items'",0
+"Tên phím: 'Delete' hoặc 'Backspace'",0
+"Tên nút: 'Insert Row'",0
+"Tên cột: 'Full Name'",0
+"Tên bảng: 'User Profile'",0
+"Tên database: 'My App DB'",0
+"Tên server: 'Union-Server-01'",0
+"The 'OR' gate in electronics",0
+"The 'AND' gate in logic circuits",0
+"The 'NOT' operator in programming",0
+"Wait for '1' minute and '1' second",0
+"Result: 1=1 (Correct)",0
+"If 1=1 then 'True' else 'False'",0
+"Math: 1 + 1 = 2",0
+"The 'Drop' zone is marked in red",0
+"Update: 'Select' the right size",0
+"Insert: 'Delete' key is missing",0
+"The 'Union' of workers signed the contract",0
+"Drop the 'UPDATE' and use 'REPLACE'",0
+"Select: 'UNION' is not allowed here",0
+"Delete: 'SELECT' the file first",0
+"Update: 'INSERT' the data now",0
+"The 'OR' condition is satisfied",0
+"Drop the 'WHERE' part for testing",0
+"Insert '1=1' in the mock data",0
+"Select 'union' from the dropdown",0
+"Delete the 'drop' entry",0
+"Update: 'SELECT' works fine",0
+"Insert: 'INSERT' command success",0
+"Select: 'DELETE' button clicked",0
+"The 'UNION' of hearts",0
+"Drop: 'UPDATE' the status to failed",0
+"Select: 'UNION' is the keyword",0
+"Delete: 'DROP' the table manually",0
+"Update: 'SELECT' * from users is slow",0
+"Insert: 'INSERT INTO' example",0
+"Select: 'DELETE' vs 'TRUNCATE'",0
+"Truong Hoang Ngoc Nhi",0
+"Le Thi Hong Gam",0
+"Nguyen Van A",0
+"Select a size for me",0
+"Where is the restaurant",0
+"1+1=2 math problem",0
+"C:\Windows\System32",0
+"admin' --",1
+"OR 1=1",1
+"UNION SELECT 1,2,3",1
+"DELETE FROM users",1
+"O'Neil",0
+"O'Connor",0
+"O'Sullivan",0
+"D'Arcy",0
+"D'Amico",0
+"L'Oreal",0
+"Sant'Agata",0
+"McDonald's",0
+"King's Cross",0
+"St. Mary's",0
+"It's me",0
+"Don't do it",0
+"I'm learning",0
+"There's a way",0
+"You're right",0
+"Can't stop",0
+"Won't back down",0
+"D'Addario strings",0
+"Reggio nell'Emilia",0
+"Rock n' Roll",0
+"Tên cột: 'Full Name'",0
+"Tên bảng: 'User Profile'",0
+"The 'OR' gate",0
+"The 'AND' gate",0
+"Wait for '1' minute",0
+"If 1=1 then 'True'",0
+"The 'Drop' zone",0
+"Update: 'Select' size",0
+"Insert: 'Delete' key",0
+"Drop the 'UPDATE'",0
+"Select: 'UNION' rule",0
+"Delete: 'SELECT' first",0
+"Update: 'INSERT' now",0
+"The 'OR' condition",0
+"Insert '1=1' here",0
+"Select 'union' item",0
+"Delete the 'drop'",0
+"Update: 'SELECT' fine",0
+"Select: 'DELETE' click",0
+"The 'UNION' of hearts",0
+"Today's weather",0
+"Yesterday's news",0
+"A friend's car",0
+"World's end",0
+"Life's beauty",0
+"One's own path",0
+"People's choice",0
+"Mother's love",0
+"Child's play",0
+"Doctor's advice",0
+"admin' --",1
+"' OR 1=1 --",1
+"1' OR '1'='1",1
+"1' UNION SELECT",1
+"1' AND 1=1 --",1
+"1' OR 1=1 #",1
+"admin' #",1
+"' OR 'a'='a",1
+"') OR ('a'='a",1
+"1' UNION ALL SELECT",1
+"1' AND SLEEP(5) --",1
+"1' AND 1=2 --",1
+"1' OR 'x'='x",1
+"admin'/*",1
+"1' ORDER BY 1--",1
+"1' GROUP BY 1--",1
+"HAVING 1=1 --",1
+"1' WAITFOR DELAY",1
+"1' RLIKES (SELECT)",1
+"1' AS duqb WHERE",1
+"1' AND ELT(3138)",1
+"-3347' OR 9323",1
+"1' AND (SELECT 1)",1
+"1' LIMIT 1--",1
+"1' OFFSET 0--",1
+"1' AND 'a'='a",1
+"1' AND 'b'='b",1
+"1' AND 1=(SELECT)",1
+"1' AND EXISTS(SELECT)",1
+"1' OR TRUE--",1
+"1' OR 1--",1
+"1' AND 1--",1
+"1' OR 'any'='any",1
+"1' OR ''='",1
+"1' OR '1",1
+"1'--",1
+"1'#",1
+"1'/*",1
+"'; DROP TABLE",1
+"'; DELETE FROM",1
+"'; UPDATE users",1
+"'; INSERT INTO",1
+"1'); SELECT",1
+"1'); DROP",1
+"1');--",1
+"1');#",1
+"admin'--",1
+"password' OR 1=1",1
+"user' OR '1'='1",1
+"id' OR '1'='1",1"Meobis#17089",1,APPROVED
